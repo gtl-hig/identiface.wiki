@@ -2,9 +2,9 @@
 
 
 
-* 28 December 2018 - commit 504c365d1836e93ccf2033e866b77bdcb2821829
+* 28 December 2018 - commit [504c365](https://github.com/gtl-hig/identiface/commit/504c365d1836e93ccf2033e866b77bdcb2821829)
 
-Angular/JS implementation had obsolete dependencies. Some of these have been updated in commit 504c365d1836e93ccf2033e866b77bdcb2821829
+Angular/JS implementation had obsolete dependencies. Some of these have been updated in commit [504c365](https://github.com/gtl-hig/identiface/commit/504c365d1836e93ccf2033e866b77bdcb2821829)
 
 ```
 npm WARN deprecated bower@1.8.4: We don't recommend using Bower for new projects. Please consider Yarn and Webpack or Parcel. You can read how to migrate legacy project here: https://bower.io/blog/2017/how-to-migrate-away-from-bower/
